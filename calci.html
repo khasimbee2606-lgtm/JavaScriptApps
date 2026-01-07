@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add two numbers</title>
+  </head>
+  <body>
+    <h1>Caluculator</h1>
+    <input type="number" id="num1" placeholder="Enter first number" />
+    <input type="number" id="num2" placeholder="Enter second number" />
+    <button onclick="addNumbers()">Add</button>
+    <button onclick="subNumbers()">sub</button>
+    <button onclick="mulNumbers()">Mul</button>
+    <button onclick="divNumbers()">div</button>
+    <p id="result"></p>
+    <script>
+      function addNumbers() {
+        const num1 = parseFloat(document.getElementById("num1").value);
+        const num2 = parseFloat(document.getElementById("num2").value);
+        const sum = num1 + num2;
+        document.getElementById("result").textContent = "Addition:" + sum;
+      }
+      function subNumbers() {
+        const num1 = parseFloat(document.getElementById("num1").value);
+        const num2 = parseFloat(document.getElementById("num2").value);
+        const sub = num1 - num2;
+        document.getElementById("result").textContent = "Subtraction:" + sub;
+      }
+      function mulNumbers() {
+        const num1 = parseFloat(document.getElementById("num1").value);
+        const num2 = parseFloat(document.getElementById("num2").value);
+        const mul = num1 * num2;
+        document.getElementById("result").textContent = "Multiplication:" + mul;
+      }
+      function divNumbers() {
+        const num1 = parseFloat(document.getElementById("num1").value);
+        const num2 = parseFloat(document.getElementById("num2").value);
+        const div = num1 / num2;
+        document.getElementById("result").textContent = "Division:" + div;
+      }
+    </script>
+  </body>
+</html>

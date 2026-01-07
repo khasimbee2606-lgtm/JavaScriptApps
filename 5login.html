@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="5validate.js"></script>
+  </head>
+  <body>
+    <h1 id="hid">Login page</h1>
+    <form onsubmit="return validate()" action="5success.html" method="post">
+      <label for="username">username:</label>
+      <input type="text" id="username" name="username" />
+      <br /><br /><!--void tag-->
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" />
+      <br /><br />
+
+      <input type="submit" value="login" id="submit" />
+      <br />
+    </form>
+  </body>
+</html>
+
+<!--require attribute is used to validate and it is in buit feature-->
+<!---action attribute is used to open next or new web page when submitted-->
+<!---post method for security purpose-->
+<!--get method default -here no security-->
